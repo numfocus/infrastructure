@@ -1,2 +1,2 @@
-sphinx==9.1.0
-pydata-sphinx-theme==0.23.0
+sphinx==9.2.0
+pydata-sphinx-theme==0.24.0
