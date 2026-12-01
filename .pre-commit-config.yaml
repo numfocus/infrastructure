@@ -16,7 +16,7 @@ repos:
       - id: check-yaml
       - id: debug-statements
   - repo: https://github.com/JoC0de/pre-commit-prettier
-    rev: v3.9.10
+    rev: v3.10.1
     hooks:
       - id: prettier
   - repo: https://github.com/adhtruong/mirrors-typos
